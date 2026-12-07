@@ -8,6 +8,8 @@ The APK is free to download. Browse newer releases and older favorites across a 
 
 The [GitHub release](https://github.com/mrbertmini/moviex-downloads/releases/tag/v2.4.15) includes a SHA-256 checksum you can use to verify your download.
 
+**Coming soon: Netflix Free.**
+
 ## App screenshots
 
 ### Android TV
