@@ -9,7 +9,11 @@ This APK will make all movies free. Browse newer releases and older favorites ac
 
 **Android TV support:** MovieX Pro supports Android TV devices running Android 8.0 or later with a compatible, up-to-date Android System WebView. Compatibility can vary by device.
 
+We are working for IOS version 
+
 The [GitHub release](https://github.com/mrbertmini/moviex-downloads/releases/tag/v2.4.15) includes a SHA-256 checksum you can use to verify your download.
+
+
 
 You can support me with 2 cups of Starbucks the apps and will be free for 6 months.
 
