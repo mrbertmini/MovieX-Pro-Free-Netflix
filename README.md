@@ -1,4 +1,4 @@
-# MovieX Pro Free Netflix, Prime Video, Apple TV, HULU, HBO MAx for Android
+# MovieX Pro Free Netflix, Prime Video, Apple TV, HULU, HBO Max for Android
 
 **[Free Download — MovieX Pro 2.4.15 (APK)](https://github.com/mrbertmini/moviex-downloads/releases/download/v2.4.15/MovieX-Pro-2.4.15.apk)**
 
