@@ -4,4 +4,6 @@
 
 The APK is free to download. Browse newer releases and older favorites across a range of genres, including titles associated with Netflix, Prime Video, HBO Max, Apple TV, Paramount+, and Hulu. Title availability may vary.
 
+**Android TV support:** MovieX Pro supports Android TV devices running Android 8.0 or later with a compatible, up-to-date Android System WebView. Compatibility can vary by device.
+
 The [GitHub release](https://github.com/mrbertmini/moviex-downloads/releases/tag/v2.4.15) includes a SHA-256 checksum you can use to verify your download.
