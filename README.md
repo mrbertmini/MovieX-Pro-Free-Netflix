@@ -19,10 +19,30 @@ You can support me with 2 cups of Starbucks the apps and will be free for 6 mont
 
 ## App screenshots
 
-### Android TV
+### Android TV · Lupin ([Netflix](https://www.netflix.com/title/80994082))
 
 ![MovieX Pro home screen on Android TV](screenshots/android-tv.png)
 
 ### Android phone
 
 ![MovieX Pro home screen on an Android phone](screenshots/android-phone.png)
+
+### Reacher episode guide ([Prime Video](https://www.primevideo.com/detail/0K16R3PLUFGC2JUE457C26O4OD)) · earlier app build
+
+![reacher](screenshots/reacher.png)
+
+### Android TV movie spotlight
+
+![tv movie](screenshots/tv-movie.png)
+
+### Android phone show spotlight
+
+![phone show](screenshots/phone-show.png)
+
+### Android TV anime spotlight
+
+![tv anime](screenshots/tv-anime.png)
+
+### Android TV player controls
+
+![tv player](screenshots/tv-player.png)
